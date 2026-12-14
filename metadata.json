@@ -1,0 +1,6 @@
+{
+  "name": "Pomodoro Timer",
+  "description": "A cozy Pomodoro timer app with a tomato aesthetic, lo-fi vibe, growing vine task tracker, and custom ambiance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
